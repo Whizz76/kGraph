@@ -1,0 +1,64 @@
+#navigation {
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    border: 1.5px dashed white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-image: linear-gradient(to top, #073f3b, #063034, #0c2229, #0c151a, #000103);
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 100;
+    transition: 0.3s all ease-in-out;
+}
+
+#crossDiv {
+    color: white;
+    height: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#crossDiv p {
+    font-family: "Press Start 2P", system-ui;
+    width: 60%;
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.navItem {
+    color: white;
+    cursor: pointer;
+    font-family: "Press Start 2P", system-ui;
+    height: 35px;
+    width: 100%;
+    padding: 5px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.navItem p {
+    font-size: 18px;
+    padding: 8px;
+    text-align: center;
+    height: 30px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navItem p:hover {
+    border: 1.5px white dotted;
+}

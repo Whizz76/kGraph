@@ -1,0 +1,80 @@
+.infoCard {
+    height: 400px;
+    width: 600px;
+    border-radius: 20px;
+    flex-direction: column;
+    background-color: transparent;
+    align-items: space-evenly;
+    justify-content: center;
+    margin: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border: 1.5px white dashed;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.infoCard:hover {
+    background-image: linear-gradient(to right bottom, #002724, #041e26, #0f151e, #0f0a11, #000000);
+    transform: scale(1.01);
+    box-shadow: rgba(0, 0, 0, 0.864) 0px 7px 29px 0px;
+}
+
+.cardText {
+    font-family: "Source Code Pro", monospace;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 10px;
+    letter-spacing: -2px;
+    word-spacing: -5px;
+}
+
+.cardHeader {
+    height: 20%;
+    font-family: "Press Start 2P", system-ui;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding: 5px;
+    line-height: 1.5;
+    margin: 20px 10px;
+    /* text-shadow: 1px 2px 3px wheat; */
+}
+
+@media only screen and (max-width: 1400px) {
+    .infoCard {
+        height: 400px;
+        width: 600px;
+        margin: 20px;
+    }
+
+    .cardText {
+        font-size: 30px;
+        letter-spacing: -1px;
+        word-spacing: -3px;
+    }
+
+    .cardHeader {
+        font-size: 30px;
+        line-height: 1.5;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .infoCard {
+        height: 300px;
+        width: 350px;
+        margin: 10px;
+    }
+
+    .cardText {
+        font-size: 20px;
+        letter-spacing: -1px;
+        word-spacing: -3px;
+    }
+
+    .cardHeader {
+        font-size: 20px;
+    }
+}

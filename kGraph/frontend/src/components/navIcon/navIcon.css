@@ -1,0 +1,24 @@
+#navIcon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    border: 3px white dotted;
+    background-color: transparent;
+    gap: 10px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 100;
+}
+
+#navIcon div {
+    width: 35px;
+    height: 2px;
+    background-color: white;
+    border-radius: 2px;
+}

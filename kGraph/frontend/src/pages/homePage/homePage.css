@@ -1,0 +1,81 @@
+.infoCardsContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#howItWorks {
+    height: 100px;
+    font-family: "Orbitron", sans-serif;
+    color: white;
+    text-shadow: 2px 1px 10px black;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bolder;
+    margin: 30px;
+}
+
+#gettingStarted {
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bolder;
+    margin-top: 50px;
+    text-shadow: 1px 2px 10px black;
+}
+
+#footer {
+    margin-top: 80px;
+    width: 98vw;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    color: white;
+    text-align: left;
+    border-top: 1.5px white dashed;
+    background-image: linear-gradient(to bottom, #073f3b, #063034, #0c2229, #0c151a, #000103);
+
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+}
+
+#about h1 {
+    text-shadow: 1px 2px 3px wheat;
+    font-family: "Press Start 2P", system-ui;
+    font-size: 30px;
+}
+
+#about p {
+    font-size: 20px;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 600;
+    margin-top: 50px;
+}
+
+@media only screen and (max-width: 1400px) {
+    .infoCardsContainer {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media only screen and (max-width: 910px) {
+
+    #howItWorks {
+        font-size: 50px;
+        margin: 30px 10px;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    #howItWorks {
+        font-size: 40px;
+    }
+}

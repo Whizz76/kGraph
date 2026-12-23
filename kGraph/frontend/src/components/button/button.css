@@ -1,0 +1,23 @@
+.customButton {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: 2px white dotted;
+    background-color: transparent;
+    border-radius: 5px;
+    height: 75px;
+    width: 400px;
+    color: white;
+    font-size: 25px;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 500;
+    cursor: pointer;
+    text-shadow: 1px 2px 20px wheat;
+    transition: all 0.3s ease-in-out;
+}
+
+.customButton:hover {
+    background-image: linear-gradient(to right bottom, #00211f, #001e23, #001b26, #001728, #001127);
+    transform: scale(1.02);
+    box-shadow: rgba(0, 0, 0, 0.864) 0px 7px 29px 0px;
+}
