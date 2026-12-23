@@ -3,4 +3,4 @@ The tree created contains nodes and edges with nodes representing the classes/mo
 This tree is stored in .json format and is downloadable to be shared with AI agents.
 AI agents can use this tree whenever they need to query the codebase.
 
-Project is ###Still Under Progress
+Project is <b>Still Under Progress</b>
